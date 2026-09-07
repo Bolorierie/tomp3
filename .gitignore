@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+downloads/
+wishlist.jsonl
+cloud-preview.png
+cats.png
+
+# PyInstaller output - all regenerable from pet.py
+build/
+dist/
+*.spec
+build.log
+tomp3-windows/
+tomp3-windows.zip
+selftest.txt
+_noconsole_result.txt

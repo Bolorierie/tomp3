@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "tomp3 bridge",
+  "version": "1.0.0",
+  "description": "Tells the local tomp3 watcher which tab is playing audio, and which track that tab is on.",
+  "permissions": ["tabs", "alarms"],
+  "host_permissions": ["http://127.0.0.1/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*", "*://*.youtu.be/*"],
+      "js": ["keepalive.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ]
+}
